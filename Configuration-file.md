@@ -3,6 +3,8 @@
 This is an example configuration file. Here you will be guided through all the available options for customizing your own.  
 The default config file is located at **config/reddit_default.json**. You should probably edit that one instead of making your own.
 
+This wiki page is out of date. The config file has been redone, but many options are still the same.
+
 # name
 Self explanatory. It is simply a name used for logging purposes. It can be anything you want.
 
